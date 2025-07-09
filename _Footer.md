@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/KinglyBugle7821/Snailspeed/wiki/Getting-Started)
